@@ -1,0 +1,7 @@
+{
+  "version": "1.6.1",
+  "versionCode": 42,
+  "changelog": "- បន្ថែមប្រព័ន្ធ Auto Update ស្វ័យប្រវត្តិពេលបើក App\n- បន្ថែមប៊ូតុងពិនិត្យ Update ដោយដៃលើ Home និង Setting\n- បន្ថែមប៊ូតុងទំនាក់ទំនង Admin Telegram (@LengAn09)\n- បន្ថែម Decor Collection Card ក្នុង Card Studio និង Update Skins ធ្នូ 2026",
+  "downloadUrl": "https://github.com/LengAn09/TLA-Hub-PB/releases/latest/download/TLA-Hub-Release.apk",
+  "forceUpdate": false
+}
