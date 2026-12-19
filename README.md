@@ -4,16 +4,16 @@ Public release channel for **TLA Hub** Android APK auto-updates only. *(Zero sou
 
 ## Latest Release
 
-- **Version**: `v1.6.3` (Build `44`)
+- **Version**: `v1.6.4` (Build `45`)
 - **Direct APK Download**: [TLA-Hub-Release.apk](https://github.com/LengAn09/TLA-Hub-PB/releases/latest/download/TLA-Hub-Release.apk)
 - **Update Metadata**: [version.json](https://raw.githubusercontent.com/LengAn09/TLA-Hub-PB/main/version.json)
 - **Admin Support (Telegram)**: [@LengAn09](https://t.me/LengAn09)
 
-## Release Notes (`v1.6.3`)
+## Release Notes (`v1.6.4`)
 
-- ដកលេខ Badge ចេញពីរូប Top Decors លើ Profile Card និង Decor Card ឱ្យឃើញតែរូបស្អាតច្បាស់
-- ធ្វើបច្ចុប្បន្នភាព README.md ស្វ័យប្រវត្តិរាល់ពេល Release ឡើង GitHub
-- កែសម្រួល Skins & Scenery និងបង្ហាញតែ Vintage Obstacles + Rare Statues លើ Card
+- បន្ថែមប៊ូតុង Backup & Restore Accounts ទាំងអស់ (.json) ក្នុង Settings
+- ប្រើ Release Key តែមួយសម្រាប់ទាំង Debug និង Release ដើម្បីកុំឱ្យមានបញ្ហា Package Conflict
+- ដកលេខ Badge ចេញពីរូប Top Decors និង auto-update README.md លើ GitHub
 
 ## Auto-Update
 
