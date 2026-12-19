@@ -1,7 +1,7 @@
 {
-  "version": "1.6.3",
-  "versionCode": 44,
-  "changelog": "- ដកលេខ Badge ចេញពីរូប Top Decors លើ Profile Card និង Decor Card ឱ្យឃើញតែរូបស្អាតច្បាស់\n- ធ្វើបច្ចុប្បន្នភាព README.md ស្វ័យប្រវត្តិរាល់ពេល Release ឡើង GitHub\n- កែសម្រួល Skins & Scenery និងបង្ហាញតែ Vintage Obstacles + Rare Statues លើ Card",
+  "version": "1.6.4",
+  "versionCode": 45,
+  "changelog": "- បន្ថែមប៊ូតុង Backup & Restore Accounts ទាំងអស់ (.json) ក្នុង Settings\n- ប្រើ Release Key តែមួយសម្រាប់ទាំង Debug និង Release ដើម្បីកុំឱ្យមានបញ្ហា Package Conflict\n- ដកលេខ Badge ចេញពីរូប Top Decors និង auto-update README.md លើ GitHub",
   "downloadUrl": "https://github.com/LengAn09/TLA-Hub-PB/releases/latest/download/TLA-Hub-Release.apk",
   "forceUpdate": false
 }
