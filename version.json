@@ -1,7 +1,7 @@
 {
-  "version": "1.6.2",
-  "versionCode": 43,
-  "changelog": "- កែសម្រួលការតម្រៀប Skins & Scenery ឱ្យត្រឹមត្រូវតាម Hero និងបំបែក Jolly / Winter Set\n- កែសម្រួល Top Decors លើ Decor Card ឱ្យបង្ហាញតែ Obstacle ឆ្នាំចាស់ៗ (Clashmas, Halloween...) និង Rare Statues (Dragon Statue, Builder Statue...)\n- ដក Tree Stump BB និង Obstacle ធម្មតាចេញពី Top Decors",
+  "version": "1.6.3",
+  "versionCode": 44,
+  "changelog": "- ដកលេខ Badge ចេញពីរូប Top Decors លើ Profile Card និង Decor Card ឱ្យឃើញតែរូបស្អាតច្បាស់\n- ធ្វើបច្ចុប្បន្នភាព README.md ស្វ័យប្រវត្តិរាល់ពេល Release ឡើង GitHub\n- កែសម្រួល Skins & Scenery និងបង្ហាញតែ Vintage Obstacles + Rare Statues លើ Card",
   "downloadUrl": "https://github.com/LengAn09/TLA-Hub-PB/releases/latest/download/TLA-Hub-Release.apk",
   "forceUpdate": false
 }
