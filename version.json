@@ -1,7 +1,7 @@
 {
-  "version": "1.6.1",
-  "versionCode": 42,
-  "changelog": "- បន្ថែមប្រព័ន្ធ Auto Update ស្វ័យប្រវត្តិពេលបើក App\n- បន្ថែមប៊ូតុងពិនិត្យ Update ដោយដៃលើ Home និង Setting\n- បន្ថែមប៊ូតុងទំនាក់ទំនង Admin Telegram (@LengAn09)\n- បន្ថែម Decor Collection Card ក្នុង Card Studio និង Update Skins ធ្នូ 2026",
+  "version": "1.6.2",
+  "versionCode": 43,
+  "changelog": "- កែសម្រួលការតម្រៀប Skins & Scenery ឱ្យត្រឹមត្រូវតាម Hero និងបំបែក Jolly / Winter Set\n- កែសម្រួល Top Decors លើ Decor Card ឱ្យបង្ហាញតែ Obstacle ឆ្នាំចាស់ៗ (Clashmas, Halloween...) និង Rare Statues (Dragon Statue, Builder Statue...)\n- ដក Tree Stump BB និង Obstacle ធម្មតាចេញពី Top Decors",
   "downloadUrl": "https://github.com/LengAn09/TLA-Hub-PB/releases/latest/download/TLA-Hub-Release.apk",
   "forceUpdate": false
 }
